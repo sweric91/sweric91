@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi, I'm Sungwoo Eric Ann 👋
 
-<!--
-**sweric91/sweric91** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Finance Technology Application Manager · Technical Program Manager (TPM)**  
+Based in Seoul, South Korea — focusing on enterprise financial systems, regulatory reporting, cloud architecture, and practical AI workflow automation.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Core Focus
+- **Financial Systems & Regulatory Reporting**: End-to-end delivery and governance for OTC derivatives reporting, IFRS9, ICOFR, and audit readiness.
+- **Technical Program & Vendor Management**: Cross-functional execution, release governance, and management of 20+ vendor resources across mission-critical banking platforms.
+- **Cloud & AI Automation**: Designing resilient architectures and automating everyday engineering and operational workflows.
+
+#### Credentials & Education
+- **M.S. in IT Management**
+- **AWS Well-Architected Proficient** (Credly Verified)
+- **PMI Generative AI Overview for Project Managers**
+
+#### Tech & Domains
+`Python` · `SQL` · `AWS` · `Financial IT` · `Regulatory Reporting` · `IT Governance` · `Git & GitHub`
+
+#### Connect
+- [LinkedIn](https://www.linkedin.com/in/sungwoo-eric-ann-37448821a/)
