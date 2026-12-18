@@ -10,6 +10,9 @@ Based in Seoul, South Korea — focusing on enterprise financial systems, regula
 - **Technical Program & Vendor Management**: Cross-functional execution, release governance, and management of 20+ vendor resources across mission-critical banking platforms.
 - **Cloud & AI Automation**: Designing resilient architectures and automating everyday engineering and operational workflows.
 
+#### Featured Project
+- **[reg-data-quality-checker](https://github.com/sweric91/reg-data-quality-checker)** — Lightweight Python validation & audit-trail toolkit for regulatory reporting datasets (schema, threshold, reconciliation, and audit report).
+
 #### Credentials & Education
 - **M.S. in IT Management**
 - **AWS Well-Architected Proficient** (Credly Verified)
