@@ -18,13 +18,13 @@ governance and verifiable audit evidence.
 | **Regulatory Reporting & Controls** | End-to-end delivery and governance for OTC derivatives reporting, IFRS 9, ICOFR/SOX and audit readiness |
 | **Technical Program & Vendor Delivery** | Cross-functional execution, release governance and management of 20+ vendor resources across mission-critical banking platforms |
 | **Cloud & Practical AI Automation** | Resilient AWS-aligned architectures and automation of everyday engineering, reporting and operational workflows |
-| **Hands-on Data Engineering** | Java 17+ tooling (standard library only) for decimal-exact reconciliation, audit-trail generation and tamper-evident hashing |
+| **Hands-on Data Engineering** | Java 25+ tooling (standard library only) for decimal-exact reconciliation, audit-trail generation and tamper-evident hashing |
 
 ---
 
 ## Featured Project — [reg-data-quality-checker](https://github.com/sweric91/reg-data-quality-checker)
 
-A compact, zero-dependency Java 17+ toolkit that turns **Regulatory Reporting · Reconciliation ·
+A compact, zero-dependency Java 25+ toolkit that turns **Regulatory Reporting · Reconciliation ·
 Control Governance** into a working, testable control — and shows how I design and operate one.
 
 - **Regulatory reporting** — 23 declarative detective rules over trade-level and summary
@@ -41,8 +41,8 @@ Control Governance** into a working, testable control — and shows how I design
 - **Operating model** — design decisions written as ADRs (`docs/ADR.md`) and a TPM gate
   runbook (`docs/TPM_RUNBOOK.md`) covering T+0/T+1 deadlines, ERROR triage, vendor feed
   failures and evidence retention.
-- **Engineering rigor** — JDK 17+ standard library only at runtime, 125 JUnit 5 unit and
-  property/fuzz tests, and GitHub Actions CI on Java 17 & 21 (plus a javac-only build).
+- **Engineering rigor** — JDK 25+ (LTS) standard library only at runtime, 125 JUnit 5 unit and
+  property/fuzz tests, and GitHub Actions CI on Java 25 (plus a javac-only build).
 
 ---
 
